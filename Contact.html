@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FitZone : salle de sport et coaching moderne.">
+<title>Contact | FitZone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+  <nav class="nav conteneur" aria-label="Navigation principale">
+    <a href="index.html" class="logo">FIT<span class="orange">ZONE</span></a>
+    <button id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="Apropos.html">À propos</a></li><li><a href="Services.html">Services</a></li><li><a href="Galerie.html">Galerie</a></li><li><a href="Contact.html" class="actif">Contact</a></li><li><a href="FAQ.html">FAQ</a></li></ul>
+  </nav>
+</header>
+<main>
+<section class="hero hero-petit"><div class="conteneur"><h1>Contactez-<span class='orange'>nous</span></h1><p>Inscrivez-vous en quelques clics.</p></div></section>
+<section class="conteneur contact-grille">
+<aside class="carte"><h3>Infos</h3><p>Tunis, Tunisie<br>+216 22 123 456<br>contact@fitzone.tn</p></aside>
+<form id="form-inscription" novalidate>
+<div><label for="nom">Nom</label><input type="text" id="nom" name="nom" placeholder=""><small class="erreur" id="err-nom"></small></div>
+<div><label for="prenom">Prénom</label><input type="text" id="prenom" name="prenom" placeholder=""><small class="erreur" id="err-prenom"></small></div>
+<div><label for="email">Email</label><input type="email" id="email" name="email" placeholder="nom@domaine.com"><small class="erreur" id="err-email"></small></div>
+<div><label for="telephone">Téléphone</label><input type="tel" id="telephone" name="telephone" placeholder="22 123 456"><small class="erreur" id="err-telephone"></small></div>
+<div><label for="naissance">Date de naissance</label><input type="date" id="naissance" name="naissance" placeholder=""><small class="erreur" id="err-naissance"></small></div>
+<fieldset><legend>Genre</legend><div class="options"><label><input type="radio" name="genre" value="Homme"> Homme</label><label><input type="radio" name="genre" value="Femme"> Femme</label></div><small class="erreur" id="err-genre"></small></fieldset>
+<fieldset><legend>Centres d'intérêt</legend><div class="options"><label><input type="checkbox" name="interets" value="Musculation"> Musculation</label><label><input type="checkbox" name="interets" value="Cardio"> Cardio</label><label><input type="checkbox" name="interets" value="Yoga"> Yoga</label><label><input type="checkbox" name="interets" value="CrossFit"> CrossFit</label></div><small class="erreur" id="err-interets"></small></fieldset>
+<div><label for="message">Message</label><textarea id="message" name="message" rows="4"></textarea><small class="erreur" id="err-message"></small></div>
+<div class="options"><button class="btn" type="submit">S'inscrire</button><button class="btn btn-contour" type="reset">Vider</button></div>
+<p id="succes" class="succes"></p></form></section>
+<section class="conteneur"><h2>Inscriptions <span class="orange">enregistrées</span></h2>
+<div class="tableau-scroll"><table><caption>Liste des membres inscrits</caption>
+<thead><tr><th>Nom</th><th>Prénom</th><th>Email</th><th>Tél.</th><th>Naissance</th><th>Genre</th><th>Intérêts</th><th>Message</th><th>Action</th></tr></thead>
+<tbody id="corps-tableau"></tbody></table></div><p id="tableau-vide" class="centre">Aucune inscription pour le moment.</p></section>
+</main>
+<footer>
+  <div class="conteneur pied">
+    <section><h3>FIT<span class="orange">ZONE</span></h3><p>Transformez votre corps, dépassez vos limites.</p></section>
+    <section><h3>Horaires</h3><ul><li>Lun-Ven : 6h - 23h</li><li>Sam-Dim : 8h - 20h</li></ul></section>
+    <address><h3>Contact</h3><ul><li>Tunis, Tunisie</li><li>+216 22 123 456</li><li>contact@fitzone.tn</li></ul></address>
+  </div>
+  <p class="copy">&copy; 2026 FitZone - Projet étudiant fictif</p>
+</footer>
+</body>
+</html>

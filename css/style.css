@@ -1,0 +1,97 @@
+/* ===== FitZone - style.css ===== */
+/* 1. Variables */
+:root{--bg:#0d0d0f;--card:#17171b;--orange:#ff6a13;--white:#f5f5f5;--muted:#a0a0a8;--ok:#2ecc71;--ko:#e74c3c;--r:14px;--ombre:0 8px 24px rgba(0,0,0,.5)}
+/* 2. Base */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
+h1,h2,h3{font-family:'Bebas Neue',sans-serif;letter-spacing:1px;line-height:1.1}
+h1{font-size:clamp(2.8rem,8vw,5.5rem)}h2{font-size:2.4rem;margin-bottom:1rem}h3{font-size:1.6rem}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.conteneur{width:min(1100px,92%);margin:auto}
+section{padding:4rem 0}
+.orange{color:var(--orange)}
+.centre{text-align:center}
+/* 3. Navigation */
+header{position:sticky;top:0;z-index:50;background:rgba(13,13,15,.95);border-bottom:1px solid #26262c}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 0}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:2rem}
+#menu{display:flex;gap:1.5rem;list-style:none}
+#menu a{position:relative;padding:.3rem 0}
+#menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--orange);transition:width .3s}
+#menu a:hover::after,#menu a.actif::after{width:100%}
+#menu-btn{display:none;background:none;border:0;color:var(--white);font-size:2rem;cursor:pointer}
+/* 4. Boutons */
+.btn{display:inline-block;background:var(--orange);color:#fff;padding:.8rem 1.8rem;border:0;border-radius:50px;font:600 1rem 'Poppins',sans-serif;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(255,106,19,.5)}
+.btn-contour{background:transparent;border:2px solid var(--orange)}
+/* 5. Hero */
+.hero{min-height:85vh;display:flex;align-items:center;background:linear-gradient(rgba(0,0,0,.65),rgba(13,13,15,.95)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600') center/cover}
+.hero-petit{min-height:40vh}
+.hero p{max-width:540px;margin:1rem 0 2rem;color:var(--muted)}
+.hero .conteneur>*{animation:monte .9s both}
+@keyframes monte{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+/* 6. Grilles et cartes */
+.grille{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.carte{background:var(--card);padding:1.8rem;border-radius:var(--r);box-shadow:var(--ombre);transition:transform .3s,border-color .3s;border:1px solid transparent}
+.carte:hover{transform:translateY(-8px);border-color:var(--orange)}
+.carte img{border-radius:var(--r);margin-bottom:1rem;height:200px;width:100%;object-fit:cover}
+.carte p{color:var(--muted)}
+.prix{font-family:'Bebas Neue',sans-serif;font-size:3rem;color:var(--orange)}
+.carte ul{list-style:none;margin:1rem 0}
+.carte li::before{content:"✔ ";color:var(--orange)}
+.populaire{border-color:var(--orange)}
+.stats{background:var(--card)}
+.compteur{font-family:'Bebas Neue',sans-serif;font-size:3.5rem;color:var(--orange)}
+.deux-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+/* 7. Tableaux */
+table{width:100%;border-collapse:collapse;margin-top:1rem;background:var(--card)}
+caption{text-align:left;padding:.8rem;font-weight:600}
+th,td{padding:.8rem;border-bottom:1px solid #2a2a31;text-align:left}
+thead{background:var(--orange)}
+tbody tr:nth-child(even){background:#1d1d22}
+tbody tr:hover{background:#26262c}
+.btn-suppr{background:var(--ko);color:#fff;border:0;padding:.4rem .8rem;border-radius:8px;cursor:pointer}
+.tableau-scroll{overflow-x:auto}
+/* 8. Formulaires */
+form{display:grid;gap:1rem}
+label,legend{font-weight:600}
+fieldset{border:1px solid #2a2a31;padding:1rem;border-radius:var(--r)}
+input[type=text],input[type=email],input[type=tel],input[type=date],input[type=number],textarea{width:100%;padding:.8rem;background:#1d1d22;color:var(--white);border:2px solid #2a2a31;border-radius:10px;font:inherit}
+input:focus,textarea:focus{outline:0;border-color:var(--orange)}
+input.valide,textarea.valide{border-color:var(--ok)}
+input.invalide,textarea.invalide{border-color:var(--ko)}
+.erreur{color:var(--ko);font-size:.85rem;min-height:1.1em;display:block}
+.options{display:flex;gap:1.2rem;flex-wrap:wrap}
+.succes{color:var(--ok);font-weight:600}
+.contact-grille{display:grid;grid-template-columns:1fr 2fr;gap:2rem}
+/* 9. FAQ */
+.faq-question{width:100%;text-align:left;background:var(--card);color:var(--white);border:0;border-left:4px solid var(--orange);padding:1.1rem;font:600 1.05rem 'Poppins',sans-serif;cursor:pointer;margin-top:1rem;border-radius:8px;display:flex;justify-content:space-between}
+.faq-question::after{content:"+";color:var(--orange);font-size:1.4rem}
+.faq-question[aria-expanded=true]::after{content:"−"}
+.faq-reponse{max-height:0;overflow:hidden;transition:max-height .4s;background:#1d1d22;padding:0 1.1rem;color:var(--muted)}
+.faq-reponse.ouvert{padding:1rem 1.1rem}
+/* 10. Galerie */
+figure{position:relative;overflow:hidden;border-radius:var(--r)}
+figure img{height:260px;width:100%;object-fit:cover;transition:transform .5s}
+figure:hover img{transform:scale(1.1)}
+figcaption{position:absolute;bottom:0;width:100%;padding:.8rem;background:linear-gradient(transparent,#000)}
+video{border-radius:var(--r);width:100%;background:#000}
+/* 11. Footer */
+footer{background:#08080a;padding:3rem 0 1rem;border-top:3px solid var(--orange)}
+.pied{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer li{list-style:none;color:var(--muted)}
+.copy{text-align:center;color:var(--muted);margin-top:2rem;font-size:.85rem}
+/* 12. Animation au scroll */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.reveal.visible{opacity:1;transform:none}
+/* 13. Responsive */
+@media (max-width:900px){.deux-col,.contact-grille{grid-template-columns:1fr}}
+@media (max-width:700px){
+ #menu-btn{display:block}
+ #menu{position:absolute;top:100%;left:0;width:100%;flex-direction:column;background:var(--bg);padding:1rem 4%;display:none}
+ #menu.ouvert{display:flex}
+ h2{font-size:2rem}
+}
+ 

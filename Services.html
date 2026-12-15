@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FitZone : salle de sport et coaching moderne.">
+<title>Services | FitZone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+  <nav class="nav conteneur" aria-label="Navigation principale">
+    <a href="index.html" class="logo">FIT<span class="orange">ZONE</span></a>
+    <button id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="Apropos.html">À propos</a></li><li><a href="Services.html" class="actif">Services</a></li><li><a href="Galerie.html">Galerie</a></li><li><a href="Contact.html">Contact</a></li><li><a href="Faq.html">FAQ</a></li></ul>
+  </nav>
+</header>
+<main>
+<section class="hero hero-petit"><div class="conteneur"><h1>Nos <span class='orange'>services</span></h1><p>Abonnements, coaching personnel et programmes.</p></div></section>
+<section class="conteneur"><h2>Abonnements</h2><div class="grille">
+<article class="carte reveal"><h3>Basic</h3><p class="prix">49 DT<small>/mois</small></p><ul><li>Accès salle</li><li>Vestiaires</li></ul><a class="btn" href="Contact.html">Choisir</a></article>
+<article class="carte populaire reveal"><h3>Premium</h3><p class="prix">89 DT<small>/mois</small></p><ul><li>Salle + cours collectifs</li><li>Bilan mensuel</li></ul><a class="btn" href="Contact.html">Choisir</a></article>
+<article class="carte reveal"><h3>Elite</h3><p class="prix">149 DT<small>/mois</small></p><ul><li>Tout inclus</li><li>4 séances coaching</li></ul><a class="btn" href="Contact.html">Choisir</a></article></div></section>
+<section class="conteneur reveal"><h2>Programmes d'entraînement</h2><div class="tableau-scroll"><table>
+<caption>Nos programmes</caption><thead><tr><th>Programme</th><th>Niveau</th><th>Durée</th><th>Objectif</th></tr></thead>
+<tbody><tr><td>Prise de masse</td><td>Intermédiaire</td><td>12 sem.</td><td>Muscle</td></tr>
+<tr><td>Perte de poids</td><td>Débutant</td><td>8 sem.</td><td>Silhouette</td></tr>
+<tr><td>CrossFit</td><td>Avancé</td><td>10 sem.</td><td>Endurance</td></tr></tbody></table></div></section>
+<section class="conteneur reveal"><h2>Calculateur d'<span class="orange">IMC</span></h2>
+<form id="imc-form"><label for="poids">Poids (kg)</label><input type="number" id="poids" step="0.1" required>
+<label for="taille">Taille (cm)</label><input type="number" id="taille" required>
+<button class="btn" type="submit">Calculer</button><p id="imc-resultat" class="succes"></p></form></section>
+</main>
+<footer>
+  <div class="conteneur pied">
+    <section><h3>FIT<span class="orange">ZONE</span></h3><p>Transformez votre corps, dépassez vos limites.</p></section>
+    <section><h3>Horaires</h3><ul><li>Lun-Ven : 6h - 23h</li><li>Sam-Dim : 8h - 20h</li></ul></section>
+    <address><h3>Contact</h3><ul><li>Tunis, Tunisie</li><li>+216 22 123 456</li><li>contact@fitzone.tn</li></ul></address>
+  </div>
+  <p class="copy">&copy; 2026 FitZone - Projet étudiant fictif</p>
+</footer>
+</body>
+</html>
