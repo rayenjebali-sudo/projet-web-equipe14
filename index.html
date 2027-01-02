@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - D'clic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== En-tête commun à toutes les pages ===== -->
+    <header id="haut">
+        <p class="logo"><a href="index.html">D'clic</a></p>
+        <p class="slogan">Apprendre à se connaître pour mieux s'orienter.</p>
+
+        <!-- Menu de navigation : aria-current indique la page ouverte -->
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="index.html" aria-current="page">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== Contenu propre à la page ===== -->
+    <main>
+
+        <!-- Bannière -->
+        <section id="banniere">
+            <h1>Passe du doute à la clarté <br>en un seul clic</h1>
+            <p>Découvre ton potentiel et construis un avenir qui te correspond.</p>
+            <p><a class="bouton" href="services.html">Explore nos tests</a></p>
+            <p><a href="#fonctionnalites">Voir comment ça marche</a></p>
+            <figure>
+                <img src="images/banniere.jpg" alt="D'clic : d'un fil emmêlé de questions part, en un clic, une route claire vers ta voie">
+                <figcaption>Apprends à te connaître avant de choisir.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Présentation de D'clic -->
+        <section id="presentation">
+            <h2>Qu'est-ce que D'clic ?</h2>
+            <p><strong>D'clic</strong> est une plateforme numérique qui t'aide à trouver
+                <em>la section ou la filière la mieux adaptée</em> à ton profil.</p>
+            <p>Elle s'adresse aux <span class="cible">lycéens</span>, aux
+                <span class="cible">bacheliers</span> et à toute personne qui cherche sa voie.</p>
+            <p><a href="apropos.html">En savoir plus sur nous</a></p>
+        </section>
+
+        <!-- Les trois fonctionnalités, en cartes -->
+        <section id="fonctionnalites">
+            <h2>Comment ça marche ?</h2>
+
+            <article class="carte">
+                <h3>Des tests</h3>
+                <p>Tests psychotechniques, psychologiques et de personnalité, élaborés par des experts.</p>
+            </article>
+
+            <article class="carte">
+                <h3>L'analyse de ton parcours</h3>
+                <p>Ton parcours scolaire est analysé avec des statistiques pertinentes.</p>
+            </article>
+
+            <article class="carte">
+                <h3>L'étude de marché</h3>
+                <p>En bonus, un aperçu du marché national et international.</p>
+            </article>
+
+            <p><a href="services.html">Voir tous nos services</a></p>
+        </section>
+
+        <!-- Citation et liens complémentaires -->
+        <aside>
+            <blockquote>
+                <p>Choisir son avenir ne doit pas être une source de stress.</p>
+            </blockquote>
+            <p>Regarde notre <a href="galerie.html">galerie</a> ou
+                <a href="contact.html">contacte-nous</a>.</p>
+        </aside>
+    </main>
+
+    <!-- ===== Pied de page commun à toutes les pages ===== -->
+    <footer>
+        <p><strong>D'clic</strong> - depuis 2026</p>
+        <ul>
+            <!-- Adresse et liens à remplacer par les vrais -->
+            <li><a href="mailto:contact@dclic.example">contact@dclic.example</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+        <p><a href="#haut">Retour en haut</a></p>
+    </footer>
+
+</body>
+</html>
+

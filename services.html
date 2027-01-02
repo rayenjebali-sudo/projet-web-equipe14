@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - D'clic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== En-tête commun à toutes les pages ===== -->
+    <header id="haut">
+        <p class="logo"><a href="index.html">D'clic</a></p>
+        <p class="slogan">Apprendre à se connaître pour mieux s'orienter.</p>
+
+        <!-- Menu de navigation : aria-current indique la page ouverte -->
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html" aria-current="page">Services</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== Contenu propre à la page ===== -->
+    <main>
+
+        <h1>Nos services</h1>
+        <p>Des outils pour mieux te connaître et choisir ta voie.</p>
+        <p><a href="#recapitulatif">Voir le tableau récapitulatif</a></p>
+
+        <!-- Les trois tests, en cartes -->
+        <section id="tests">
+            <h2>Nos tests</h2>
+
+            <article class="carte">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 17h6M17 14v6"/></svg>
+                <h3>Tests psychotechniques</h3>
+                <p>Pour évaluer ta logique et tes aptitudes.</p>
+            </article>
+
+            <article class="carte">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-8-5-8-11a4 4 0 0 1 8-2 4 4 0 0 1 8 2c0 6-8 11-8 11z"/></svg>
+                <h3>Tests psychologiques</h3>
+                <p>Pour mieux comprendre tes motivations et tes intérêts.</p>
+            </article>
+
+            <article class="carte">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+                <h3>Tests de personnalité</h3>
+                <p>Pour découvrir tes traits de caractère et tes points forts.</p>
+            </article>
+        </section>
+
+        <!-- Analyse et étude de marché, en cartes -->
+        <section id="analyses">
+            <h2>Aller plus loin</h2>
+
+            <article class="carte">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5"/></svg>
+                <h3>Analyse du parcours scolaire</h3>
+                <p>Ton parcours est étudié avec des statistiques pertinentes.</p>
+            </article>
+
+            <article class="carte">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-6M22 20H2"/></svg>
+                <h3>Étude de marché</h3>
+                <p>En bonus, les opportunités en Tunisie et à l'international.</p>
+            </article>
+        </section>
+
+        <!-- Les étapes, dans l'ordre -->
+        <section id="parcours">
+            <h2>Ton parcours en 4 étapes</h2>
+            <ol>
+                <li>Tu crées ton inscription.</li>
+                <li>Tu passes les tests.</li>
+                <li>Nous analysons tes réponses et ton parcours scolaire.</li>
+                <li>Tu découvres la section ou la filière la mieux adaptée.</li>
+            </ol>
+
+            <h3>Bien préparer ton test</h3>
+            <h4>Avant de commencer</h4>
+            <p>Installe-toi dans un endroit calme.</p>
+            <h5>Pendant le test</h5>
+            <p>Réponds avec sincérité.</p>
+            <h6>Le petit conseil</h6>
+            <p>Il n'y a pas de mauvaise réponse sur ta personnalité.</p>
+        </section>
+
+        <!-- Tableau récapitulatif -->
+        <section id="recapitulatif">
+            <h2>Récapitulatif</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Service</th>
+                        <th scope="col">Ce qu'il t'apporte</th>
+                        <th scope="col">Public</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tests psychotechniques</td>
+                        <td>Connaître tes aptitudes</td>
+                        <td>Lycéens et bacheliers</td>
+                    </tr>
+                    <tr>
+                        <td>Tests psychologiques</td>
+                        <td>Comprendre tes motivations</td>
+                        <td>Lycéens et bacheliers</td>
+                    </tr>
+                    <tr>
+                        <td>Tests de personnalité</td>
+                        <td>Identifier tes points forts</td>
+                        <td>Toute personne</td>
+                    </tr>
+                    <tr>
+                        <td>Analyse du parcours scolaire</td>
+                        <td>Trouver la section ou la filière adaptée</td>
+                        <td>Lycéens et bacheliers</td>
+                    </tr>
+                    <tr>
+                        <td>Étude de marché</td>
+                        <td>Découvrir les opportunités</td>
+                        <td>Toute personne</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><a href="contact.html">Une question ? Contacte-nous</a></p>
+        </section>
+    </main>
+
+    <!-- ===== Pied de page commun à toutes les pages ===== -->
+    <footer>
+        <p><strong>D'clic</strong> - depuis 2026</p>
+        <ul>
+            <!-- Adresse et liens à remplacer par les vrais -->
+            <li><a href="mailto:contact@dclic.example">contact@dclic.example</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+        <p><a href="#haut">Retour en haut</a></p>
+    </footer>
+
+</body>
+</html>

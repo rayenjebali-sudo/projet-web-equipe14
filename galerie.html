@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - D'clic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== En-tête commun à toutes les pages ===== -->
+    <header id="haut">
+        <p class="logo"><a href="index.html">D'clic</a></p>
+        <p class="slogan">Apprendre à se connaître pour mieux s'orienter.</p>
+
+        <!-- Menu de navigation : aria-current indique la page ouverte -->
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="galerie.html" aria-current="page">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== Contenu propre à la page ===== -->
+    <main>
+
+        <h1>Notre galerie</h1>
+        <p>Découvre nos publications et notre réel.</p>
+        <p><a href="#video">Aller à la vidéo</a></p>
+
+        <!-- Images -->
+        <section id="images">
+            <h2>Nos publications</h2>
+
+            <figure>
+                <img src="images/1.jpg" alt="Une route qui serpente et la question : et si tu apprenais à mieux te connaître avant de choisir ?">
+                <figcaption>Apprendre à se connaître</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/2.jpg" alt="Le constat : choisir sans se connaître, c'est avancer à l'aveugle. Vision floue, surcharge d'information, conseils génériques.">
+                <figcaption>Le constat</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/3.jpg" alt="Des tests élaborés par des experts : psychotechniques, psychologiques et de personnalité.">
+                <figcaption>Nos outils</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/4.jpg" alt="Un jeune de dos face à des panneaux : médecine, ingénierie, gestion, informatique.">
+                <figcaption>Choisir son avenir sans stress</figcaption>
+            </figure>
+        </section>
+
+        <!-- Vidéo -->
+        <section id="video">
+            <h2>Notre réel</h2>
+            <figure>
+                <video controls preload="metadata" width="320">
+                    <source src="images/reel.mp4" type="video/mp4">
+                    Ton navigateur ne peut pas lire cette vidéo.
+                </video>
+                <figcaption>Perdu dans ton orientation ?</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <!-- ===== Pied de page commun à toutes les pages ===== -->
+    <footer>
+        <p><strong>D'clic</strong> - depuis 2026</p>
+        <ul>
+            <!-- Adresse et liens à remplacer par les vrais -->
+            <li><a href="mailto:contact@dclic.example">contact@dclic.example</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+        <p><a href="#haut">Retour en haut</a></p>
+    </footer>
+
+</body>
+</html>
