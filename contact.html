@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - D'clic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== En-tête commun à toutes les pages ===== -->
+    <header id="haut">
+        <p class="logo"><a href="index.html">D'clic</a></p>
+        <p class="slogan">Apprendre à se connaître pour mieux s'orienter.</p>
+
+        <!-- Menu de navigation : aria-current indique la page ouverte -->
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== Contenu propre à la page ===== -->
+    <main>
+
+        <h1>Contacte-nous</h1>
+        <p>Une question sur ton orientation ? <a href="#coordonnees">Voir nos coordonnées</a></p>
+
+        <!-- Formulaire : novalidate laisse le JavaScript afficher toutes les erreurs -->
+        <section id="formulaire">
+            <h2>Ton message</h2>
+            <form id="formContact" novalidate>
+
+                <div class="champ">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ton nom" required>
+                    <span class="erreur" id="erreurNom"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Ton prénom" required>
+                    <span class="erreur" id="erreurPrenom"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@site.com" required>
+                    <span class="erreur" id="erreurEmail"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="8 chiffres" required>
+                    <span class="erreur" id="erreurTelephone"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="dateNaissance">Date de naissance</label>
+                    <input type="date" id="dateNaissance" name="dateNaissance" required>
+                    <span class="erreur" id="erreurDate"></span>
+                </div>
+
+                <div class="champ">
+                    <label for="moyenne">Moyenne (facultatif)</label>
+                    <input type="number" id="moyenne" name="moyenne" placeholder="Ex. : 14.5" min="0" max="20" step="0.01">
+                    <span class="erreur" id="erreurMoyenne"></span>
+                </div>
+
+                <fieldset>
+                    <legend>Genre</legend>
+                    <input type="radio" id="genre-femme" name="genre" value="Femme" required>
+                    <label for="genre-femme">Femme</label>
+                    <input type="radio" id="genre-homme" name="genre" value="Homme">
+                    <label for="genre-homme">Homme</label>
+                    <span class="erreur" id="erreurGenre"></span>
+                </fieldset>
+
+                <div class="champ">
+                    <label for="niveau">Niveau</label>
+                    <select id="niveau" name="niveau">
+                        <option value="Lycéen">Lycéen</option>
+                        <option value="Bachelier">Bachelier</option>
+                        <option value="Étudiant">Étudiant</option>
+                        <option value="Autre">Autre</option>
+                    </select>
+                </div>
+
+                <fieldset>
+                    <legend>Centres d'intérêt</legend>
+                    <input type="checkbox" id="interet-sciences" name="interets" value="Sciences">
+                    <label for="interet-sciences">Sciences</label>
+                    <input type="checkbox" id="interet-informatique" name="interets" value="Informatique">
+                    <label for="interet-informatique">Informatique</label>
+                    <input type="checkbox" id="interet-gestion" name="interets" value="Gestion">
+                    <label for="interet-gestion">Gestion</label>
+                    <input type="checkbox" id="interet-lettres" name="interets" value="Lettres et langues">
+                    <label for="interet-lettres">Lettres et langues</label>
+                    <input type="checkbox" id="interet-arts" name="interets" value="Arts">
+                    <label for="interet-arts">Arts</label>
+                    <span class="erreur" id="erreurInterets"></span>
+                </fieldset>
+
+                <div class="champ">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Entre 10 et 300 caractères" required></textarea>
+                    <span class="erreur" id="erreurMessage"></span>
+                </div>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+
+        <!-- Les lignes seront ajoutées par le JavaScript -->
+        <section id="resultats">
+            <h2>Messages envoyés</h2>
+            <table id="tableResultats">
+                <thead>
+                    <tr>
+                        <th scope="col">Nom</th>
+                        <th scope="col">Prénom</th>
+                        <th scope="col">E-mail</th>
+                        <th scope="col">Téléphone</th>
+                        <th scope="col">Date de naissance</th>
+                        <th scope="col">Moyenne</th>
+                        <th scope="col">Genre</th>
+                        <th scope="col">Niveau</th>
+                        <th scope="col">Centres d'intérêt</th>
+                        <th scope="col">Message</th>
+                        <th scope="col">Action</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <!-- Coordonnées fictives -->
+        <section id="coordonnees">
+            <h2>Nos coordonnées</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Nom</th>
+                        <th scope="col">Rôle</th>
+                        <th scope="col">E-mail</th>
+                        <th scope="col">Téléphone</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Rayen Jebali</td>
+                        <td>Chef de projet</td>
+                        <td><a href="mailto:rayen.jebali38@dclic.example">rayen.jebali38@dclic.example</a></td>
+                        <td><a href="tel:01561216">01561216</a></td>
+                    </tr>
+                    <tr>
+                        <td>Ranym Jelassi</td>
+                        <td>HTML</td>
+                        <td><a href="mailto:ranym.jelassi76@dclic.example">ranym.jelassi76@dclic.example</a></td>
+                        <td><a href="tel:01122139">01122139</a></td>
+                    </tr>
+                    <tr>
+                        <td>Mariem Aloui</td>
+                        <td>CSS</td>
+                        <td><a href="mailto:mariem.aloui46@dclic.example">mariem.aloui46@dclic.example</a></td>
+                        <td><a href="tel:01351743">01351743</a></td>
+                    </tr>
+                    <tr>
+                        <td>Rim Achour</td>
+                        <td>JavaScript</td>
+                        <td><a href="mailto:rim.achour17@dclic.example">rim.achour17@dclic.example</a></td>
+                        <td><a href="tel:01927640">01927640</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- ===== Pied de page commun à toutes les pages ===== -->
+    <footer>
+        <p><strong>D'clic</strong> - depuis 2026</p>
+        <ul>
+            <!-- Adresse et liens à remplacer par les vrais -->
+            <li><a href="mailto:contact@dclic.example">contact@dclic.example</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+        <p><a href="#haut">Retour en haut</a></p>
+    </footer>
+
+</body>
+</html>
